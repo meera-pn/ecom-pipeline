@@ -1,0 +1,19 @@
+# Single-container Airflow for local learning. Not for production.
+services:
+  airflow:
+    build: .
+    command: standalone
+    user: "${AIRFLOW_UID:-50000}:0"
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/dags
+      PYTHONPATH: /opt/airflow/project
+    volumes:
+      - ./dags:/opt/airflow/project/dags
+      - ./src:/opt/airflow/project/src
+      - ./sql:/opt/airflow/project/sql
+      - ./config:/opt/airflow/project/config
+      - ./data:/opt/airflow/project/data
+      - ./logs:/opt/airflow/logs
