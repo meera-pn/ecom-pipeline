@@ -74,6 +74,7 @@ The Docker setup expects the data paths to stay under `data/`.
 | 2017-11-25 | 499 | 580 | passed |
 | 2017-11-26 | 391 | 456 | passed |
 | **Total** | **2,066** | **2,402** | |
+
 A single day (2017-11-24) ran in about 12 s on a MacBook Air.
 
 
