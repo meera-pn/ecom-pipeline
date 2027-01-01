@@ -68,11 +68,12 @@ Paths, file names, Spark size and log level are in `config/settings.yaml`.
 The Docker setup expects the data paths to stay under `data/`.
 
 ## Results
-| Date range | Fact rows | Runtime | Quality Checks |
+| Date | Orders | Fact Rows | Quality Checks |
 |---|---|---|---|
 | 2017-11-24 | 1,176 | 1,366 | passed |
 | 2017-11-25 | 499 | 580 | passed |
 | 2017-11-26 | 391 | 456 | passed |
 | **Total** | **2,066** | **2,402** | |
+A single day (2017-11-24) ran in about 12 s on a MacBook Air.
 
 
